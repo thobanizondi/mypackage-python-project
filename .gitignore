@@ -1,0 +1,5 @@
+# Ignore package metadata
+mypackage.egg-info
+
+# Ignore Python cache files
+mypackage/__pycache__/
